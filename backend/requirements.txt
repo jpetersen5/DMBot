@@ -9,10 +9,10 @@ Flask-redis==0.4.0
 python-dotenv==1.2.4
 gunicorn==27.0.1
 supabase==2.34.1
-httpx==0.28.1
+httpx==0.29.0
 httpcore==1.0.9
 requests==2.34.2
 PyJWT==2.15.1
 gevent==26.9.0
 simple-websocket==1.1.0
-redis==8.1.0
+redis==8.2.0
